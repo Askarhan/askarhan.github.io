@@ -4471,4 +4471,5 @@ window.I18N_EN = {"Россия":"Russia",
 "Гуманитарная помощь бедным странам: {0}. Репутация агрессора снизилась.":"Humanitarian aid to poor countries: {0}. Your aggressor reputation went down.",
 "Репутация агрессора: {0}":"Aggressor reputation: {0}",
 "Репарации: {0} получила {1}. Отношения с ней стали лучше, репутация агрессора снизилась.":"Reparations: {0} received {1}. Relations with it improved, your aggressor reputation went down.",
-"{0} больше не наш сателлит: мы отпустили её сами. Репутация агрессора снизилась.":"{0} is no longer our satellite: we let it go ourselves. Your aggressor reputation went down."};
+"{0} больше не наш сателлит: мы отпустили её сами. Репутация агрессора снизилась.":"{0} is no longer our satellite: we let it go ourselves. Your aggressor reputation went down.",
+"Проверка инструментов магазина. Читов в этой сборке нет.":"A check of the store tools. There are no cheats in this build."};
